@@ -1,1 +1,1 @@
-Welcome to the ConfigLite wiki!
+[Creating a ConfigStore]
