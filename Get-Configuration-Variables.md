@@ -1,0 +1,37 @@
+## Environment Variables
+
+If an environment variable is found for the configuration, it will take precedence, _e.g._:
+
+> `config.ini`
+```ini
+HTTP_PORT=8888
+```
+
+When trying to get the configuration, the value from the `ini` file will be ignored, _i.e._:
+
+```csharp
+// assuming environment variable HTTP_PORT exists with value 80
+
+int httpPort = store.Get("HTTP_PORT", 8080);
+
+// httpPort will have value 80
+```
+
+## `INI` sections
+
+ConfigLite supports `INI` sections, to use them, add the `section` parameter to the `Get`, `GetWithDefaultValue` or `Contains` functions, e.g.:
+
+```csharp
+
+string val1 = store.Get<string>("SECTION1", "VAL1");
+int val2 = store.Get("SECTION2", "VAL2", 10);
+
+bool val3exists = store.Contains("SECTION3", "VAL3");
+```
+
+## Default Values
+
+If a value is not found, a default value for the type is returned, _i.e._:
+* For `string`, a default value is `null`
+* For `int`, a default value is `0`
+* For `bool`, a default value is `false`
