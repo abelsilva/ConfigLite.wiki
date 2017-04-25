@@ -1,1 +1,1 @@
-[Creating a ConfigStore]
+[[Creating a ConfigStore]]
