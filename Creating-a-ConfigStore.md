@@ -15,13 +15,13 @@ ConfigStore store = ConfigStore.CreateFromFile("config.ini", "MY_APP");
 ## From Environment Variables with prefix:
 
 ```csharp
-ConfigStore store = ConfigStore.CreateFromEnvVar("MY_APP");
+ConfigStore store = ConfigStore.Create("MY_APP");
 ```
 > Config file may be used if an environment variable called `MY_APP_CONFIG_FILE` is found and is not empty
 
 ## From Environment Variables:
 
 ```csharp
-ConfigStore store = ConfigStore.CreateFromEnvVar();
+ConfigStore store = ConfigStore.Create();
 ```
 > Config file may be used if an environment variable called `CONFIG_FILE` is found and is not empty
