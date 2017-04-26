@@ -24,7 +24,10 @@ int httpPort = store.Get("HTTP_PORT", 8080);
 PORT=80
 ```
 
-ConfigLite supports `INI` sections, to use them, add the `section` parameter to the `Get`, `GetWithDefaultValue` or `Contains` functions, e.g.:
+ConfigLite supports `INI` sections, to use them, add the `section` parameter to the functions:
+* `Get`
+* `GetWithDefaultValue`
+* `Contains`
 
 ```csharp
 
