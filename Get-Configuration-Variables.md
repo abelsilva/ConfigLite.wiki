@@ -19,6 +19,11 @@ int httpPort = store.Get("HTTP_PORT", 8080);
 
 ## `INI` sections
 
+```ini
+[HTTP]
+PORT=80
+```
+
 ConfigLite supports `INI` sections, to use them, add the `section` parameter to the `Get`, `GetWithDefaultValue` or `Contains` functions, e.g.:
 
 ```csharp
@@ -30,11 +35,6 @@ bool val3exists = store.Contains("SECTION3", "VAL3");
 ```
 
 The sections are also supported when overriding using environment variables:
-
-```ini
-[HTTP]
-PORT=80
-```
 
 > With environment variable prefix `MY_APP`, the override variable should be `MY_APP_HTTP_PORT`
 
