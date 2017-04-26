@@ -17,6 +17,8 @@ int httpPort = store.Get("HTTP_PORT", 8080);
 // httpPort will have value 80
 ```
 
+A configuration found in an environment variable will be used even if it is not defined in the `ini` file
+
 ## `INI` sections
 
 ```ini
