@@ -29,6 +29,17 @@ int val2 = store.Get("SECTION2", "VAL2", 10);
 bool val3exists = store.Contains("SECTION3", "VAL3");
 ```
 
+The sections are also supported when overriding using environment variables:
+
+```ini
+[HTTP]
+PORT=80
+```
+
+> With environment variable prefix `MY_APP`, the override variable should be `MY_APP_HTTP_PORT`
+
+> Without any environment variable prefix, the override variable should be `HTTP_PORT`
+
 ## Default Values
 
 If a value is not found, a default value for the type is returned, _i.e._:
